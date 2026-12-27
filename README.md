@@ -1,13 +1,22 @@
+<div align="center">
+
 # 🚨 ResQRoute — Dynamic Emergency Escape & Evacuation Intelligence
 
 > **“Most navigation apps find the fastest route. ResQRoute finds the safest route when the city is in danger.”**
 
-[![React 19](https://img.shields.io/badge/React-19.0-61DAFB?logo=react&logoColor=black)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-6.0-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
-[![TailwindCSS](https://img.shields.io/badge/Tailwind-4.0-38B2AC?logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Google Gemini](https://img.shields.io/badge/Google_Gemini-3.6_Flash-4285F4?logo=google&logoColor=white)](https://ai.google.dev/)
-[![Leaflet](https://img.shields.io/badge/Maps-Leaflet_1.9-199900?logo=leaflet&logoColor=white)](https://leafletjs.com/)
-[![Node.js](https://img.shields.io/badge/Backend-Node.js_Express-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-resqroute--jgo0.onrender.com-DC2626?style=for-the-badge&logo=render&logoColor=white)](https://resqroute-jgo0.onrender.com)
+[![React 19](https://img.shields.io/badge/React-19.0-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-6.2-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![TailwindCSS](https://img.shields.io/badge/Tailwind-4.1-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![Google Gemini](https://img.shields.io/badge/Google_Gemini-3.6_Flash-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
+[![Leaflet](https://img.shields.io/badge/Maps-Leaflet_1.9-199900?style=for-the-badge&logo=leaflet&logoColor=white)](https://leafletjs.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
+
+[Open Live Demo](https://resqroute-jgo0.onrender.com) • [Key Capabilities](#-key-capabilities) • [Tech Stack](#-tech-stack) • [Getting Started](#-getting-started) • [Deploy on Render](#-deploying-to-the-web-free-on-render)
+
+</div>
+
+---
 
 **ResQRoute** is a mission-critical emergency evacuation decision engine and navigation platform designed for catastrophic scenarios — flash floods, landslides, wildfires, structural hazards, and earthquakes. Instead of conventional shortest-distance algorithms, ResQRoute combines real-time geospatial routing, simulated IoT sensor telemetry, human physiological vulnerability indexing, and **Google Gemini 3.6 Flash** to guide citizens and first responders to verified safe havens.
 
